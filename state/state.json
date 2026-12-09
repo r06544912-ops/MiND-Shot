@@ -4171,13 +4171,13 @@
   "vwap_revert_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 17710,
+      "duration_sec": 21775,
       "entry": 1526.92,
       "exit_style": "revert",
       "init_sl": 1642.3411297840053,
       "last_bar": 1796832000,
-      "live_pnl_leveraged": 16.96,
-      "live_pnl_pct": 1.696,
+      "live_pnl_leveraged": 16.07,
+      "live_pnl_pct": 1.607,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4219,7 +4219,7 @@
       "side": "short",
       "sl": 1642.3411297840053,
       "strategy_id": "vwap_revert_eth",
-      "target": 1474.2773385125345,
+      "target": 1475.1417215731271,
       "tf": "4h",
       "tp": null
     },
