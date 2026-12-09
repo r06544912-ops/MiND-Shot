@@ -3644,13 +3644,13 @@
   "stoch_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 0,
+      "duration_sec": 9152,
       "entry": 1437.63,
       "exit_style": "bracket",
       "init_sl": 1324.983600960562,
       "last_bar": 1796803200,
-      "live_pnl_leveraged": 0.0,
-      "live_pnl_pct": 0.0,
+      "live_pnl_leveraged": 6.27,
+      "live_pnl_pct": 0.627,
       "ml_snap": {
         "_pred": {
           "experts": {
