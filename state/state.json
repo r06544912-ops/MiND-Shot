@@ -3468,13 +3468,13 @@
   "rsi2_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 152340,
+      "duration_sec": 156584,
       "entry": 1458.18,
       "exit_style": "bracket",
       "init_sl": 1382.0749318266487,
       "last_bar": 1797048000,
-      "live_pnl_leveraged": 2.04,
-      "live_pnl_pct": 0.204,
+      "live_pnl_leveraged": 3.64,
+      "live_pnl_pct": 0.364,
       "ml_snap": {
         "_pred": {
           "experts": {
