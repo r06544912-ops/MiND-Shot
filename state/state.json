@@ -3549,13 +3549,13 @@
   "rsi2_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 24101,
+      "duration_sec": 31767,
       "entry": 1384.44,
       "exit_style": "bracket",
       "init_sl": 1336.7616670468844,
-      "last_bar": 1797292800,
-      "live_pnl_leveraged": -19.87,
-      "live_pnl_pct": -1.987,
+      "last_bar": 1797307200,
+      "live_pnl_leveraged": -8.62,
+      "live_pnl_pct": -0.862,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -3843,7 +3843,7 @@
   },
   "stoch_bracket_eth": {
     "active_trade": null,
-    "last_signal_bar": 1797292800,
+    "last_signal_bar": 1797307200,
     "ml": {
       "cal": {
         "a": 1.0219787170981163,
@@ -4086,13 +4086,13 @@
   "vwap_bracket_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 24101,
+      "duration_sec": 31767,
       "entry": 1384.44,
       "exit_style": "bracket",
       "init_sl": 1336.7616670468844,
-      "last_bar": 1797292800,
-      "live_pnl_leveraged": -19.87,
-      "live_pnl_pct": -1.987,
+      "last_bar": 1797307200,
+      "live_pnl_leveraged": -8.62,
+      "live_pnl_pct": -0.862,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4377,13 +4377,13 @@
   "vwap_revert_eth": {
     "active_trade": {
       "asset": "ETH",
-      "duration_sec": 24101,
+      "duration_sec": 31767,
       "entry": 1384.44,
       "exit_style": "revert",
       "init_sl": 1320.8688893958458,
-      "last_bar": 1797292800,
-      "live_pnl_leveraged": -19.87,
-      "live_pnl_pct": -1.987,
+      "last_bar": 1797307200,
+      "live_pnl_leveraged": -8.62,
+      "live_pnl_pct": -0.862,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4425,7 +4425,7 @@
       "side": "long",
       "sl": 1320.8688893958458,
       "strategy_id": "vwap_revert_eth",
-      "target": 1441.6769039685717,
+      "target": 1437.2066679425698,
       "tf": "4h",
       "tp": null
     },
@@ -4668,13 +4668,13 @@
   "zscore_revert_btc": {
     "active_trade": {
       "asset": "BTC",
-      "duration_sec": 24101,
+      "duration_sec": 31767,
       "entry": 45731.2,
       "exit_style": "revert",
       "init_sl": 43076.43228890783,
-      "last_bar": 1797292800,
-      "live_pnl_leveraged": -42.43,
-      "live_pnl_pct": -4.243,
+      "last_bar": 1797307200,
+      "live_pnl_leveraged": -22.08,
+      "live_pnl_pct": -2.208,
       "ml_snap": {
         "_pred": {
           "experts": {
@@ -4716,7 +4716,7 @@
       "side": "long",
       "sl": 43076.43228890783,
       "strategy_id": "zscore_revert_btc",
-      "target": 47203.704999999965,
+      "target": 47085.17999999998,
       "tf": "4h",
       "tp": null
     },
